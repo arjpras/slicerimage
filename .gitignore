@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# Large 3D model / volume binaries (regenerate by running the scripts in Slicer)
+# GitHub rejects files >100 MB; these run 27–191 MB each.
+*.stl
+*.nii
+*.nii.gz
+
+# Regeneratable sample data (downloaded from Slicer's MRHead sample)
+sample_data/
+
+# Keep the human-readable analysis reports (*.txt) — they document real output.

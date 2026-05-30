@@ -1,0 +1,38 @@
+======================================================================
+BATCH PROCESSING SUMMARY
+Processed: 2026-05-29 18:31:09
+======================================================================
+
+OVERVIEW
+  Total Cases: 3
+  Successful: 3
+  Failed: 0
+
+CASE MANIFEST
+----------------------------------------------------------------------
+✓ Case 001: brain_mri (SUCCESS)
+    Output: /Users/ArjunPrasad/Desktop/slicerimage/batch_output/case_001_brain_mri
+✓ Case 002: brain_mri (SUCCESS)
+    Output: /Users/ArjunPrasad/Desktop/slicerimage/batch_output/case_002_brain_mri
+✓ Case 003: brain_mri (SUCCESS)
+    Output: /Users/ArjunPrasad/Desktop/slicerimage/batch_output/case_003_brain_mri
+
+COHORT STATISTICS (across successful cases)
+----------------------------------------------------------------------
+
+White Matter
+  Mean Volume: 161.19 cm³
+  Range: 161.19 - 161.19 cm³
+  Std Dev: 0.00 cm³
+
+Gray Matter
+  Mean Volume: 953.66 cm³
+  Range: 953.66 - 953.66 cm³
+  Std Dev: 0.00 cm³
+
+CSF
+  Mean Volume: 2465.49 cm³
+  Range: 2465.49 - 2465.49 cm³
+  Std Dev: 0.00 cm³
+
+======================================================================

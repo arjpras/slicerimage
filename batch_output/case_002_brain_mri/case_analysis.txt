@@ -1,0 +1,27 @@
+======================================================================
+CASE ANALYSIS REPORT
+Case: brain_mri
+Generated: 2026-05-29 18:30:56
+======================================================================
+
+SEGMENTATION RESULTS
+----------------------------------------------------------------------
+
+WHITE MATTER
+  Volume: 161.19 cm³
+  Voxels: 161186
+  % of Total: 1.9%
+
+GRAY MATTER
+  Volume: 953.66 cm³
+  Voxels: 953660
+  % of Total: 11.2%
+
+CSF
+  Volume: 2465.49 cm³
+  Voxels: 2465488
+  % of Total: 28.9%
+
+SUMMARY
+  Total Segmented: 3580.33 cm³
+  Coverage: 42.0%

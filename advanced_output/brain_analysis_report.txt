@@ -1,0 +1,47 @@
+======================================================================
+3D SLICER BRAIN SEGMENTATION ANALYSIS REPORT
+Generated: 2026-05-29 16:07:05
+======================================================================
+
+INPUT VOLUME
+  Name: MRHead_4
+  Dimensions: 256 × 256 × 130 voxels
+  Spacing: 1.00 × 1.00 × 1.00 mm/voxel
+  Total volume: 2465488 mm³ (2465.5 cm³)
+
+SEGMENTATION RESULTS
+----------------------------------------------------------------------
+
+WHITE MATTER
+  Volume: 161.19 cm³ (161186 mm³)
+  Voxels: 161186
+  Surface Area: 0.0 cm² (0 mm²)
+  Mesh Triangles: 0
+  % of Total: 6.5%
+
+GRAY MATTER
+  Volume: 953.66 cm³ (953660 mm³)
+  Voxels: 953660
+  Surface Area: 0.0 cm² (0 mm²)
+  Mesh Triangles: 0
+  % of Total: 38.7%
+
+CSF
+  Volume: 2465.49 cm³ (2465488 mm³)
+  Voxels: 2465488
+  Surface Area: 0.0 cm² (0 mm²)
+  Mesh Triangles: 0
+  % of Total: 100.0%
+
+SUMMARY
+  Total Segmented Volume: 3580.33 cm³
+  Coverage: 145.2% of input volume
+
+FILES EXPORTED
+  - white_matter_model.stl  (3D surface mesh)
+  - gray_matter_model.stl  (3D surface mesh)
+  - csf_model.stl  (3D surface mesh)
+  - segmentations.nii.gz  (label map volume)
+  - brain_analysis_report.txt  (this file)
+
+======================================================================

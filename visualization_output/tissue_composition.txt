@@ -1,0 +1,11 @@
+TISSUE COMPOSITION BREAKDOWN
+
+White Matter       1.9% 
+                161.19 cm³
+
+Gray Matter       11.2% █████
+                953.66 cm³
+
+CSF               28.9% ██████████████
+                2465.49 cm³
+
